@@ -1,0 +1,42 @@
+[
+  {
+    "id": "medexpo",
+    "title": "Medexpo",
+    "type": "EXHIBITION",
+    "image": "Medexpo.jpeg",
+    "description": "Medexpo is the premier medical exhibition brought to you by Excel 2025 in collaboration with BMA MEC. Step into the shoes of medical professionals as you experience the workings of an simulated MICU, solve puzzles, tackle challenges, get hands-on experience and save lives by preventing a virus outbreak.",
+    "modalImages": [
+      "Medexpo.jpeg"
+    ]
+  },
+  {
+    "id": "bioheist",
+    "title": "Bioheist",
+    "type": "GAME ROOM",
+    "image": "uploads/1768285417155.jpeg",
+    "description": "Bioheist, a high energy game room where you race against time to seal the containment breach and save the world from yet another virus outbreak. Don your gear, identify the virus, make a vaccine and save the day in this epic five part journey.",
+    "modalImages": [
+      "uploads/1768285417155.jpeg"
+    ]
+  },
+  {
+    "id": "lifeline",
+    "title": "Lifeline",
+    "type": "COMPETITION",
+    "image": "Lifeline.jpeg",
+    "description": "Lifeline is a high-energy biomedical showdown by Excel 2025 in collaboration with the Biomedical Association, designed to test how well you connect ideas, circuits, and arguments. From sharp puzzles and hands-on circuitry to focused debates, Lifeline challenges your technical instinct, teamwork, and clarity under pressure.",
+    "modalImages": [
+      "Lifeline.jpeg"
+    ]
+  },
+  {
+    "id": "medworks",
+    "title": "MedWorks",
+    "type": "WORKSHOP",
+    "image": "Medworks.jpeg",
+    "description": "MedWorks is a practical workshop series by Excel 2025, in collaboration with the Biomedical Association and Cyrix Healthcare Private Limited, designed to bridge classroom concepts with real medical technology.",
+    "modalImages": [
+      "Medworks.jpeg"
+    ]
+  }
+]

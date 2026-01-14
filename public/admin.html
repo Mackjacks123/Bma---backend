@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMA Admin</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #050505;
+            --accent-cyan: #00f2ff;
+            --accent-pink: #ff004c;
+            --text-white: #ffffff;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-white);
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Login Form */
+        #login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-box {
+            background: #111;
+            padding: 40px;
+            border: 1px solid var(--accent-cyan);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        input {
+            background: #222;
+            border: 1px solid var(--border);
+            color: #fff;
+            padding: 10px;
+            margin: 10px 0;
+            width: 100%;
+            border-radius: 4px;
+        }
+
+        button {
+            background: var(--accent-cyan);
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #fff;
+        }
+
+        button.delete-btn {
+            background: var(--accent-pink);
+            color: #fff;
+            margin-left: 10px;
+            padding: 5px 10px;
+            font-size: 0.8rem;
+        }
+
+        /* Dashboard */
+        #dashboard {
+            display: none;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 20px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 20px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            color: var(--text-white);
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            font-family: 'Rajdhani', sans-serif;
+            text-transform: uppercase;
+        }
+
+        .tab-btn.active {
+            color: var(--accent-cyan);
+            border-bottom: 2px solid var(--accent-cyan);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        .item-list {
+            display: grid;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .item-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid var(--border);
+        }
+
+        .item-info {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .item-img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .add-form {
+            background: #111;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border: 1px solid var(--border);
+        }
+
+        .add-form h3 {
+            color: var(--accent-cyan);
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #aaa;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Login Section -->
+    <div id="login-container">
+        <div class="login-box">
+            <h2 style="font-family:'Rajdhani'; color:var(--accent-cyan);">ADMIN LOGIN</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="login()">LOGIN</button>
+            <p id="login-error" style="color:var(--accent-pink); margin-top:10px; display:none;">Invalid credentials</p>
+        </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:40px;">
+            <h1 style="font-family:'Rajdhani';">BMA Admin Dashboard</h1>
+            <button onclick="logout()" style="background:#333; color:#fff;">LOGOUT</button>
+        </div>
+
+        <div class="nav-tabs">
+            <button class="tab-btn active" onclick="switchTab('events')">Events</button>
+            <button class="tab-btn" onclick="switchTab('team')">Team</button>
+            <button class="tab-btn" onclick="switchTab('gallery')">Gallery</button>
+            <button class="tab-btn" onclick="switchTab('settings')">Settings</button>
+        </div>
+
+        <!-- EVENTS TAB -->
+        <div id="tab-events" class="tab-content active">
+            <div class="add-form">
+                <h3 id="event-form-title">Add New Event</h3>
+                <input type="hidden" id="event-edit-mode" value="false">
+                <input type="text" id="event-id" placeholder="ID (e.g., medexpo)">
+                <input type="text" id="event-title" placeholder="Title">
+                <input type="text" id="event-type" placeholder="Type (e.g., WORKSHOP)">
+                <input type="file" id="event-image-f" accept="image/*"
+                    style="background:#222; border:1px solid #333; color:#fff; width:100%;">
+                <input type="hidden" id="event-current-image" value="">
+                <textarea id="event-desc" placeholder="Description"
+                    style="width:100%; background:#222; border:1px solid #333; color:#fff; padding:10px; min-height:80px; margin:10px 0;"></textarea>
+                <div style="display:flex; gap:10px;">
+                    <button id="event-submit-btn" onclick="submitEvent()">ADD EVENT</button>
+                    <button id="event-cancel-btn" onclick="cancelEdit('event')"
+                        style="display:none; background:#555;">CANCEL</button>
+                </div>
+            </div>
+            <div id="events-list" class="item-list"></div>
+        </div>
+
+        <!-- TEAM TAB -->
+        <div id="tab-team" class="tab-content">
+            <div class="add-form">
+                <h3 id="team-form-title">Add Team Member</h3>
+                <input type="hidden" id="team-edit-mode" value="false">
+                <input type="hidden" id="team-edit-index" value="">
+                <input type="hidden" id="team-edit-category" value="">
+
+                <select id="team-category"
+                    style="width:100%; padding:10px; background:#222; color:#fff; border:1px solid #444; margin:10px 0;">
+                    <option value="Administration & Executive">Administration & Executive</option>
+                    <option value="Executive">Executive</option>
+                    <option value="Core Committee">Core Committee</option>
+                    <option value="Department Heads">Department Heads</option>
+                </select>
+                <input type="text" id="member-name" placeholder="Name">
+                <input type="text" id="member-role" placeholder="Role">
+                <input type="file" id="member-image-f" accept="image/*"
+                    style="background:#222; border:1px solid #333; color:#fff; width:100%;">
+                <input type="hidden" id="member-current-image" value="">
+
+                <div style="display:flex; gap:10px;">
+                    <button id="team-submit-btn" onclick="submitTeamMember()">ADD MEMBER</button>
+                    <button id="team-cancel-btn" onclick="cancelEdit('team')"
+                        style="display:none; background:#555;">CANCEL</button>
+                </div>
+            </div>
+            <div id="team-list" class="item-list"></div>
+        </div>
+
+        <!-- GALLERY TAB -->
+        <div id="tab-gallery" class="tab-content">
+            <div class="add-form">
+                <h3 id="gallery-form-title">Add Gallery Section</h3>
+                <input type="hidden" id="gallery-edit-mode" value="false">
+                <input type="text" id="gallery-title" placeholder="Section Title (e.g., New Event)">
+                <input type="file" id="gallery-images-f" accept="image/*" multiple
+                    style="background:#222; border:1px solid #333; color:#fff; width:100%;">
+
+                <div style="display:flex; gap:10px;">
+                    <button id="gallery-submit-btn" onclick="submitGallery()">ADD SECTION</button>
+                    <button id="gallery-cancel-btn" onclick="cancelEdit('gallery')"
+                        style="display:none; background:#555;">CANCEL</button>
+                </div>
+            </div>
+            <div id="gallery-list" class="item-list"></div>
+        </div>
+
+    </div>
+
+    <!-- SETTINGS TAB -->
+    <div id="tab-settings" class="tab-content">
+        <div class="add-form">
+            <h3>General Settings</h3>
+
+            <label style="display:block; margin-top:20px; color:#aaa;">Website Logo</label>
+            <div style="display:flex; gap:20px; align-items:center;">
+                <img id="current-logo" src="" style="height:50px; border:1px solid #555;">
+                <input type="file" id="settings-logo-f" accept="image/*"
+                    style="background:#222; border:1px solid #333; color:#fff;">
+            </div>
+
+            <label style="display:block; margin-top:20px; color:#aaa;">Background Video/Image</label>
+            <div style="display:flex; gap:20px; align-items:center;">
+                <video id="current-bg" src="" style="height:100px; border:1px solid #555;" muted loop autoplay></video>
+                <input type="file" id="settings-bg-f" accept="video/*,image/*"
+                    style="background:#222; border:1px solid #333; color:#fff;">
+            </div>
+
+            <button onclick="saveSettings()" style="margin-top:20px;">SAVE SETTINGS</button>
+        </div>
+    </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+{
+    "Administration & Executive": [
+        {
+            "name": "Dr. Sajitha",
+            "role": "Staff In-Charge",
+            "image": "team-members/Dr Sajitha S Nair.jpg"
+        }
+    ],
+    "Executive": [
+        {
+            "name": "Ganga Sivaraj",
+            "role": "Chairperson",
+            "image": "team-members/Ganga Sivaraj.jpg"
+        },
+        {
+            "name": "Cebin Tom Baby",
+            "role": "Vice Chairperson",
+            "image": "team-members/CEBIN TOM BABY.jpg"
+        }
+    ],
+    "Core Committee": [
+        {
+            "name": "Sheethal K.S",
+            "role": "Secretary",
+            "image": "team-members/Sheethal K S.png"
+        },
+        {
+            "name": "Jebin Thomas",
+            "role": "Joint Sec",
+            "image": "team-members/Jebin Thomas.jpg"
+        },
+        {
+            "name": "Abin Joson",
+            "role": "Tech Coord",
+            "image": "team-members/Abin Joson.jpeg"
+        },
+        {
+            "name": "Gokul M",
+            "role": "Treasurer",
+            "image": "team-members/Gokul M.jpg"
+        },
+        {
+            "name": "Waffa M",
+            "role": "PC Doc Head",
+            "image": "team-members/Waffa M.jpg"
+        }
+    ],
+    "Department Heads": [
+        {
+            "names": "Abheerasree & Philip",
+            "role": "Event Heads",
+            "images": [
+                "team-members/Abheerasree K S.jpg",
+                "team-members/Philip_Jobi.jpg"
+            ],
+            "isDual": true
+        },
+        {
+            "names": "Jyothi & Niya",
+            "role": "Social Media",
+            "images": [
+                "team-members/Jyothy Lakshmi v u.jpg",
+                "team-members/Niya T S.jpg"
+            ],
+            "isDual": true
+        },
+        {
+            "names": "Abhinand & Sahva",
+            "role": "Marketing",
+            "images": [
+                "team-members/Abhinand C Mohan.jpg",
+                "team-members/Sahva_C.jpg"
+            ],
+            "isDual": true
+        },
+        {
+            "names": "Nandita & Vishnupriya",
+            "role": "Echo & Impulse",
+            "images": [
+                "team-members/Nandita R Nambiar.jpg",
+                "team-members/Vishnupriya.jpeg"
+            ],
+            "isDual": true
+        },
+        {
+            "names": "Alina & Amritha",
+            "role": "Design Heads",
+            "images": [
+                "team-members/ALINA JUDE.jpg",
+                "team-members/Amritha M.png"
+            ],
+            "isDual": true
+        },
+        {
+            "names": "Sonu & Advaith",
+            "role": "Content Heads",
+            "images": [
+                "team-members/Sonu Saji.jpg",
+                "team-members/Advaith.jpg"
+            ],
+            "isDual": true
+        },
+        {
+            "names": "Aparna & Jeslin",
+            "role": "Bidd Charge",
+            "images": [
+                "team-members/Aparna R.jpg",
+                "team-members/Jeslin Rose Joseph.jpg"
+            ],
+            "isDual": true
+        },
+        {
+            "name": "Neena Ann",
+            "role": "EMBS Rep",
+            "image": "team-members/Neena Ann.jpeg"
+        },
+        {
+            "name": "Sagara JP",
+            "role": "Doc Head",
+            "image": "team-members/Sagara J P.jpg"
+        },
+        {
+            "name": "Meenakshi Anu",
+            "role": "Alumni Rep",
+            "image": "team-members/Meenakshi Anu Menon.jpg"
+        },
+        {
+            "names": "Nandana & Devitha",
+            "role": "Initiative",
+            "images": [
+                "team-members/Nandana R.jpg",
+                "team-members/Devitha Dileepkumar.jpg"
+            ],
+            "isDual": true
+        }
+    ]
+}

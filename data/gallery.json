@@ -1,0 +1,57 @@
+[
+    {
+        "title": "Code 2 Signal",
+        "images": [
+            "gallery/Code 2 signal/code 2 signal.png",
+            "gallery/Code 2 signal/code 2 signal2.png",
+            "gallery/Code 2 signal/code 2 signal3.png",
+            "gallery/Code 2 signal/code 2 signal4.png",
+            "gallery/Code 2 signal/code 2 signal5.png",
+            "gallery/Code 2 signal/code 2 signal6.png",
+            "gallery/Code 2 signal/code 2 signal7.png"
+        ]
+    },
+    {
+        "title": "Arduignite",
+        "images": [
+            "gallery/arduignite/arduino2.png",
+            "gallery/arduignite/arduino.png",
+            "gallery/arduignite/arduino3.png",
+            "gallery/arduignite/arduino4.png",
+            "gallery/arduignite/arduino5.png"
+        ]
+    },
+    {
+        "title": "Invasio",
+        "images": [
+            "gallery/Invasivo/Invasivo4.png",
+            "gallery/Invasivo/Invasivo2.png",
+            "gallery/Invasivo/Invasivo3.png",
+            "gallery/Invasivo/Invasivo.png",
+            "gallery/Invasivo/Invasivo5.png",
+            "gallery/Invasivo/Invasivo6.png",
+            "gallery/Invasivo/Invasivo7.png",
+            "gallery/Invasivo/Invasivo8.png",
+            "gallery/Invasivo/Invasivo9.png"
+        ]
+    },
+    {
+        "title": "Expert Talk",
+        "images": [
+            "gallery/Expert Talk Session/talk1.png",
+            "gallery/Expert Talk Session/talk2.png",
+            "gallery/Expert Talk Session/talk3.png",
+            "gallery/Expert Talk Session/talk4.png",
+            "gallery/Expert Talk Session/talk5.png",
+            "gallery/Expert Talk Session/talk6.png",
+            "gallery/Expert Talk Session/talk7.png"
+        ]
+    },
+    {
+        "title": "MedMind",
+        "images": [
+            "gallery/Medmind/Medmind.png",
+            "gallery/Medmind/Medmind2.png"
+        ]
+    }
+]
